@@ -1,0 +1,133 @@
+{
+  "version": 2,
+  "mode": "brevo",
+  "generatedAt": "2026-12-16T17:57:45.652Z",
+  "staleAfterMin": 5760,
+  "checkEveryMin": 4320,
+  "runUrl": "https://github.com/welbiauto/welbi-status/actions/workflows/monitor.yml",
+  "global": {
+    "state": "warn",
+    "message": "Funcionamiento parcial. Estamos revisando una incidencia.",
+    "highlight": "Envío y recepción de mensajes: sin solicitudes recientes."
+  },
+  "components": [
+    {
+      "id": "pagina",
+      "name": "Disponibilidad de la página",
+      "critical": true,
+      "state": "ok",
+      "summary": "Página accesible",
+      "detail": "HTTP 200 · 1218 ms",
+      "cause": null,
+      "checkedAt": "2026-12-16T17:57:45.652Z"
+    },
+    {
+      "id": "formulario",
+      "name": "Funcionamiento del formulario",
+      "critical": true,
+      "state": "ok",
+      "summary": "Formulario disponible",
+      "detail": "Campos y seguridad correctos · reCAPTCHA visible en navegador · el servidor valida los envíos",
+      "cause": null,
+      "checkedAt": "2026-12-16T17:57:45.652Z"
+    },
+    {
+      "id": "envio",
+      "name": "Envío y recepción de mensajes",
+      "critical": true,
+      "state": "warn",
+      "summary": "Sin solicitudes recientes",
+      "detail": "El último aviso se envió hace 4 días. Puede ser poco tráfico: un envío de prueba lo confirma",
+      "cause": null,
+      "checkedAt": "2026-12-16T17:57:45.652Z"
+    },
+    {
+      "id": "automatizaciones",
+      "name": "Automatizaciones y notificaciones",
+      "critical": false,
+      "state": "ok",
+      "summary": "Notificaciones operativas",
+      "detail": "Brevo envía los avisos del formulario y tiene envíos disponibles",
+      "cause": null,
+      "checkedAt": "2026-12-16T17:57:45.652Z"
+    }
+  ],
+  "lastCheck": {
+    "at": "2026-12-16T17:57:45.652Z",
+    "result": "Con avisos",
+    "responseMs": 1218
+  },
+  "reception": {
+    "lastMessageAt": null,
+    "lastTestAt": null
+  },
+  "requests": {
+    "source": "brevo",
+    "lastAt": "2026-12-12T05:14:26.085Z",
+    "newSincePrevious": false,
+    "previousCheckAt": "2026-12-15T02:45:36.176Z"
+  },
+  "lastIncident": {
+    "openedAt": "2026-12-16T17:57:45.652Z",
+    "resolvedAt": null,
+    "severity": "warn",
+    "summary": "Envío y recepción de mensajes: sin solicitudes recientes.",
+    "components": [
+      "envio"
+    ],
+    "status": "abierta"
+  },
+  "incidents": [
+    {
+      "openedAt": "2026-12-16T17:57:45.652Z",
+      "resolvedAt": null,
+      "severity": "warn",
+      "summary": "Envío y recepción de mensajes: sin solicitudes recientes.",
+      "components": [
+        "envio"
+      ],
+      "status": "abierta"
+    },
+    {
+      "openedAt": "2026-12-07T20:15:00.311Z",
+      "resolvedAt": "2026-12-11T00:11:05.861Z",
+      "severity": "warn",
+      "summary": "Envío y recepción de mensajes: sin solicitudes recientes.",
+      "components": [
+        "envio"
+      ],
+      "status": "resuelta"
+    },
+    {
+      "openedAt": "2026-11-28T16:10:29.377Z",
+      "resolvedAt": "2026-12-04T15:57:48.061Z",
+      "severity": "warn",
+      "summary": "Envío y recepción de mensajes: sin solicitudes recientes.",
+      "components": [
+        "envio"
+      ],
+      "status": "resuelta"
+    },
+    {
+      "openedAt": "2026-11-16T09:25:50.524Z",
+      "resolvedAt": "2026-11-23T08:11:11.573Z",
+      "severity": "warn",
+      "summary": "Envío y recepción de mensajes: sin solicitudes recientes.",
+      "components": [
+        "envio"
+      ],
+      "status": "resuelta"
+    },
+    {
+      "openedAt": "2026-10-26T07:34:20.422Z",
+      "resolvedAt": "2026-11-10T08:24:32.111Z",
+      "severity": "fail",
+      "summary": "La página y el formulario funcionan, pero no se ha podido confirmar que las solicitudes lleguen al buzón.",
+      "components": [
+        "envio",
+        "pagina"
+      ],
+      "status": "resuelta"
+    }
+  ]
+}
